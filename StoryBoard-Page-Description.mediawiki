@@ -1,2 +1,1 @@
-<img width="412" height="917" alt="loading screen" src="https://github.com/user-attachments/assets/3d0f79e4-9d9a-4d1b-93b9-fd6a7739c95b" />
-On launch, the app shows the logo and a tagline and for 3 seconds while it loads. No user input is needed; the app advances automatically to the entrant Home screen.
+<img width="1701" height="2200" alt="page1 drawio" src="https://github.com/user-attachments/assets/f8872d17-2027-41c9-a755-86bf5cae5486" />
