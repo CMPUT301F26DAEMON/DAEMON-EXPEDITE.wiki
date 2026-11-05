@@ -26,3 +26,36 @@
 The following user stories involve notifications that will appear as pop-ups in the final application design and are therefore not shown in the storyboard:
 
 [US 01.03.01, US 01.03.02, US 01.05.01, US 01.05.02, US 01.07.02]
+
+## 2. Campsite Owner
+### Campsite Owner Profile and Campsite Management
+<img width="498" height="634" alt="page8 drawio" src="https://github.com/user-attachments/assets/6609606f-96d8-4528-83eb-7aa100c08349" />
+
+### Campsite Owner Registration, Details, and Editing
+<img width="868" height="1300" alt="page9 drawio" src="https://github.com/user-attachments/assets/e84bfdc4-3353-487c-afe4-9d75d736ab5e" />
+
+### Campsite Location Selection and QR Code Generation
+<img width="556" height="662" alt="page10 drawio" src="https://github.com/user-attachments/assets/8bef37f9-8bf8-41a9-975f-99d60202f5b6" />
+
+### Campsite Owner Lottery Creation and Management
+<img width="751" height="1246" alt="page11 drawio" src="https://github.com/user-attachments/assets/94b2c1cc-174c-4a4b-9a8f-f89f8a0b3bfb" />
+
+### Campsite Owner Notifications and Messaging
+<img width="1028" height="763" alt="page12 drawio" src="https://github.com/user-attachments/assets/ad868b94-1e93-45f4-920e-adef12df670c" />
+
+### Campsite Owner Reservation Management
+<img width="910" height="734" alt="page13 drawio" src="https://github.com/user-attachments/assets/d1d21c02-944b-44cf-aa92-d6b048e668fe" />
+
+## 3. Admin
+### Administrator Profile, Campsite Browsing, and Campsite Management
+<img width="814" height="819" alt="page14 drawio" src="https://github.com/user-attachments/assets/391e9385-dc3e-4b4b-b031-5c62f777956d" />
+
+### Administrator Messages and Notifications Management
+<img width="516" height="615" alt="page15 drawio" src="https://github.com/user-attachments/assets/82d9fbbc-4184-40dc-b5cf-2acce3515940" />
+
+### Administrator Image Browsing and Removal
+<img width="1094" height="715" alt="page16 drawio" src="https://github.com/user-attachments/assets/c24888c5-06ad-4b7c-abd9-74976646e74e" />
+
+### Administrator Profile Browsing and Removal
+<img width="542" height="677" alt="page17 drawio" src="https://github.com/user-attachments/assets/03ddd644-f02a-401d-845f-43cb1d931daa" />
+
