@@ -12,3 +12,11 @@
 
 ### Entrant Reservations Management and Campsite Ratings
 <img width="925" height="657" alt="page4 drawio" src="https://github.com/user-attachments/assets/cc9c25b3-1c62-4c8d-bd9a-45d86b8691c0" />
+
+### Campsite Policies and QR Code Scanning
+<img width="453" height="600" alt="page5 drawio" src="https://github.com/user-attachments/assets/f37bbf59-bb77-4276-8f4b-6016eaca3bea" />
+
+### Entrant Lottery Management and Reservation Decisions
+<img width="819" height="810" alt="page6 drawio" src="https://github.com/user-attachments/assets/57c5fad2-9def-4c4c-87b1-fb2879abd888" />
+
+
