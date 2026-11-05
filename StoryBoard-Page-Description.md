@@ -2,13 +2,13 @@
 
 ## 1. Entrant
 ### App Launch and Entrant Campsite Browsing & Filtering
-<img width="988" height="794" alt="page1 drawio" src="https://github.com/user-attachments/assets/b0942fef-a49e-419f-9822-d0288061111f" />
+<img width="987" height="794" alt="page1 drawio" src="https://github.com/user-attachments/assets/3d51ed1e-38a4-41bf-bef5-630ad3b5f61f" />
 
 ### Entrant Profile Management
-<img width="1039" height="676" alt="page2" src="https://github.com/user-attachments/assets/4f037982-fe34-499b-9c0a-64865072c188" />
+<img width="1039" height="676" alt="page2 drawio" src="https://github.com/user-attachments/assets/8bfe21f2-68be-432b-9ec5-617ee67277cb" />
 
 ### Campsite Details, Lottery Status, and Map View
-<img width="1056" height="1112" alt="page3" src="https://github.com/user-attachments/assets/d25c86e3-b4e4-4201-b98f-3b1cbb02b0c1" />
+<img width="1056" height="1113" alt="page3 drawio" src="https://github.com/user-attachments/assets/59f1e5cb-b7f4-4c73-af72-31fc059ae9c4" />
 
 ### Entrant Reservations Management and Campsite Ratings
 <img width="925" height="657" alt="page4 drawio" src="https://github.com/user-attachments/assets/cc9c25b3-1c62-4c8d-bd9a-45d86b8691c0" />
