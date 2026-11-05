@@ -11,4 +11,4 @@
 <img width="1056" height="1112" alt="page3" src="https://github.com/user-attachments/assets/d25c86e3-b4e4-4201-b98f-3b1cbb02b0c1" />
 
 ### Entrant Reservations Management and Campsite Ratings
-<img width="3471" height="2463" alt="page4 drawio" src="https://github.com/user-attachments/assets/c2455843-45b1-49e1-af13-d9f623c2dfc9" />
+<img width="925" height="657" alt="page4 drawio" src="https://github.com/user-attachments/assets/cc9c25b3-1c62-4c8d-bd9a-45d86b8691c0" />
