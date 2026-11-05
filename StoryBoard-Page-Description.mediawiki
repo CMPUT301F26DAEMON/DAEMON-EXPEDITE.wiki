@@ -1,1 +1,2 @@
-<img alt="CMPUT 301  Story Board Page Descriptions(1)" src="https://github.com/user-attachments/assets/a2558370-0100-4a67-bccc-060f0c7e7590" style="max-width: none; />
+<img width="412" height="917" alt="loading screen" src="https://github.com/user-attachments/assets/3d0f79e4-9d9a-4d1b-93b9-fd6a7739c95b" />
+On launch, the app shows the logo and a tagline and for 3 seconds while it loads. No user input is needed; the app advances automatically to the entrant Home screen.
