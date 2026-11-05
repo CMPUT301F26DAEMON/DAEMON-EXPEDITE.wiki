@@ -19,4 +19,10 @@
 ### Entrant Lottery Management and Reservation Decisions
 <img width="819" height="810" alt="page6 drawio" src="https://github.com/user-attachments/assets/57c5fad2-9def-4c4c-87b1-fb2879abd888" />
 
+### Campsite Reservation Booking, Confirmation, and Cancellation
+<img width="1206" height="1096" alt="page7 drawio" src="https://github.com/user-attachments/assets/b555553e-3be8-4cc2-9da0-1fca2e847dfb" />
 
+### **Note:** 
+The following user stories involve notifications that will appear as pop-ups in the final application design and are therefore not shown in the storyboard:
+
+[US 01.03.01, US 01.03.02, US 01.05.01, US 01.05.02, US 01.07.02]
