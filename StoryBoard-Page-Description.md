@@ -54,7 +54,8 @@ The following user stories involve notifications that will appear as pop-ups in 
 <img width="516" height="615" alt="page15 drawio" src="https://github.com/user-attachments/assets/82d9fbbc-4184-40dc-b5cf-2acce3515940" />
 
 ### Administrator Image Browsing and Removal
-<img width="1094" height="715" alt="page16 drawio" src="https://github.com/user-attachments/assets/c24888c5-06ad-4b7c-abd9-74976646e74e" />
+<img width="1200" height="907" alt="page16 drawio" src="https://github.com/user-attachments/assets/8a881afb-b6d0-4945-ad4f-b0b7b2274d6b" />
+
 
 ### Administrator Profile Browsing and Removal
 <img width="542" height="677" alt="page17 drawio" src="https://github.com/user-attachments/assets/03ddd644-f02a-401d-845f-43cb1d931daa" />
