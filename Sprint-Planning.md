@@ -70,4 +70,4 @@ Everyone worked individually on their divided tasks and kept the rest of the tea
 | Implement remaining user flows | Keya, Uday, Amitej |
 
 ### Sprint Review
-*To be completed*
+All planned deliverables were completed by November 6th
