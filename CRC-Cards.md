@@ -1,3 +1,1 @@
-
-
-<img width="4202" height="3863" alt="CRC Cards-Page-1 drawio" src="https://github.com/user-attachments/assets/371576e8-0ab8-4ee5-8cdf-cb459083d5b3" />
+<img width="2923" height="3003" alt="CRC Cards-Page-1 drawio" src="https://github.com/user-attachments/assets/9d9aec56-f16e-4923-9b8a-6ce3e0de58ad" />
