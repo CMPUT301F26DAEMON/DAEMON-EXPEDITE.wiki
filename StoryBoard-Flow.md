@@ -1,4 +1,4 @@
-<img width="4000" height="2250" alt="Expedite_Storyboard-images-0" src="https://github.com/user-attachments/assets/529cfd65-e18a-4bcc-a687-64494b60760d" />
+<img width="4000" height="2250" alt="Expedite_Storyboard-images-0" src="https://github.com/user-attachments/assets/529cfd65-e18a-4bcc-a687-64494b60760d" style="max-width: none; width: 100%;"/>
 <img width="4000" height="2250" alt="Expedite_Storyboard-images-1" src="https://github.com/user-attachments/assets/a40bf270-a097-4a8e-9f50-556c955a1e14" />
 <img width="4000" height="2250" alt="Expedite_Storyboard-images-2" src="https://github.com/user-attachments/assets/da56e0f0-fb05-4a94-a09e-7c3b28b5575e" />
 <img width="4000" height="2250" alt="Expedite_Storyboard-images-3" src="https://github.com/user-attachments/assets/6c5864bd-329a-4066-961e-91e6ca63b270" />
