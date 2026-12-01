@@ -70,4 +70,46 @@ Everyone worked individually on their divided tasks and kept the rest of the tea
 | Implement remaining user flows | Keya, Uday, Amitej |
 
 ### Sprint Review
-All planned deliverables were completed by November 6th
+All planned deliverables for project 3 were completed by November 6th
+
+---
+
+## Sprint 4: November 10 Meeting
+
+### Planned Work and Assignments
+
+| Task | Assigned To | Details |
+|---|---|---|
+| Project 3 demo video | Keya, Amitej, Uday | Made a demo video for Project 3. |
+| Figma update and new screens | Amitej, Keya | Updated the Figma mockup and added new screens. |
+| Remaining screens | Armaan, Shivane, Zorawar | Implemented the remaining screens. |
+| UML refactor and model classes | Keya | Refactored the UML where required and implemented the remaining model classes. |
+| Model class cleanup | Amitej | Removed database functions from the model classes. |
+| Remaining database functions | Uday | Implemented the remaining database functions. |
+
+---
+
+## Sprint 5: November 15
+
+### Planned Work and Assignments
+
+| Task | Assigned To | Details |
+|---|---|---|
+| QR code and messaging system | Uday | Implemented the QR code feature end to end, plus the messaging system. |
+| Notifications, ratings, admin functionality | Keya | Implemented notifications, ratings, and admin functionality. |
+| Screen integration and app redesign | Amitej | Hooked up screens, redesigned the app, created screens, added an easter egg, and built lottery booking and reservation workflows. |
+| Screens | Armaan, Shivane, Zorawar | Built screens. |
+
+---
+
+## Sprint 6: November 26
+
+### Planned Work and Assignments
+
+| Task | Assigned To | Details |
+|---|---|---|
+| Remaining user stories and bug fixes | Keya | Completed the remaining user stories and fixed bugs. |
+| Bug discussion | Whole team | Discussed outstanding bugs. |
+
+### Sprint Review
+The team completed the app.
