@@ -1,1 +1,1 @@
-<img width="3012" height="2956" alt="UML" src="https://github.com/user-attachments/assets/9a204fe6-6705-4799-b39e-786c1590737b" />
+<img width="3012" height="3003" alt="UML Diagram drawio" src="https://github.com/user-attachments/assets/cde43b30-e491-4855-97f0-137dafa53996" />
